@@ -32,7 +32,8 @@ export default function ImportantDatesSection() {
                                 >
                                     <td className="p-4 font-bold text-[#4A121A] border-r border-[#C59B27]/20">
                                         {item.activity}
-                                    
+                                        </td>
+                                   
 <td className="p-4 font-black text-[#722332]">
     {item.oldDate && (
         <span
