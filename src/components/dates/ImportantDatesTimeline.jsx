@@ -126,13 +126,35 @@ function ContentCard({ item, color, align }) {
 
                         <div className={`h-0.5 w-6 md:w-8 rounded-full opacity-30 ${color.text.replace('text-', 'bg-')}`}></div>
 
-                        {/* Fluid Typography for Date */}
-                        <p className="font-semibold tracking-wide opacity-80" style={{ fontSize: 'clamp(0.5625rem, 1.5vw, 0.75rem)' }}>
-                            {item.oldDate && (
-                                <span className="line-through text-red-500/80 mr-1.5">{item.oldDate}</span>
-                            )}
-                            {item.date}
-                        </p>
+                  
+{/* Fluid Typography for Date */}
+<div className="flex flex-col gap-1"
+    style={{ fontSize: 'clamp(0.5625rem, 1.5vw, 0.75rem)' }}>
+
+    {item.oldDate && (
+        <span
+            style={{
+                textDecoration: 'line-through',
+                textDecorationColor: '#DC2626',
+                textDecorationThickness: '2px',
+                color: '#DC2626',
+                fontWeight: '600'
+            }}
+        >
+            {item.oldDate}
+        </span>
+    )}
+
+    <span className="font-bold text-[#5B1824]">
+        {item.date}
+    </span>
+
+    {item.oldDate && (
+        <span className="text-green-700 font-semibold">
+            (Deadline Extended)
+        </span>
+    )}
+</div>
                     </div>
                 </div>
             </div>
