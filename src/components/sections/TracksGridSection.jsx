@@ -189,6 +189,7 @@ export default function TracksGridSection() {
                     >
                       <img
                         src={session.flyerImage}
+                        referrerPolicy="no-referrer"
                         alt={session.flyerAlt}
                         className="w-full h-auto object-cover rounded-xl group-hover/poster:scale-102 transition-transform duration-300"
                       />
@@ -204,8 +205,8 @@ export default function TracksGridSection() {
 
                     <div className="flex flex-col sm:flex-row gap-2.5 pt-1">
                       <a
-                        href={session.flyerImage}
-                        download="Quantum_Photonics_Special_Session_Flyer.jpg"
+                        href={session.flyerDownloadUrl}
+                        download
                         className="flex-1 inline-flex items-center justify-center gap-2 px-4 py-2.5 bg-[#4A121A] hover:bg-[#611822] !text-[#FAF5EB] font-bold text-xs rounded-xl border border-[#C59B27] shadow-sm transition-all text-center uppercase tracking-wider"
                       >
                         <svg className="w-4 h-4 text-[#F0CB6F]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -412,8 +413,8 @@ export default function TracksGridSection() {
 
               <div className="flex items-center gap-2 flex-shrink-0">
                 <a
-                  href={activeModalFlyer.flyerImage}
-                  download="Quantum_Photonics_Special_Session_Flyer.jpg"
+                  href={activeModalFlyer.flyerDownloadUrl}
+                  download
                   className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#C59B27] hover:bg-[#D4A936] text-[#2F0B11] text-xs font-bold transition-colors shadow-sm"
                 >
                   <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -442,6 +443,7 @@ export default function TracksGridSection() {
             <div className="flex-1 overflow-auto bg-neutral-900/95 flex items-center justify-center p-3 sm:p-5">
               <img
                 src={activeModalFlyer.flyerImage}
+                referrerPolicy="no-referrer"
                 alt={activeModalFlyer.flyerAlt}
                 className="max-h-[78vh] w-auto object-contain rounded-lg shadow-2xl border border-white/10"
               />

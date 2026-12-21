@@ -92,6 +92,7 @@ export default function ApprovedSpecialSessionsSection() {
               >
                 <img
                   src={session.flyerImage}
+                  referrerPolicy="no-referrer"
                   alt={session.flyerAlt}
                   className="w-full h-full object-cover sm:object-contain object-top group-hover/img:scale-102 transition-transform duration-500"
                   loading="lazy"
