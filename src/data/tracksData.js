@@ -145,7 +145,7 @@ export const tracks = [
 
 export const submissionCta = {
     title: "Ready to Submit Your Paper?",
-    description: "Submit your camera-ready manuscript on Microsoft CMT. Final submission deadline is December 20, 2026.",
+    description: "Submit your full paper on Microsoft CMT. Final submission deadline is January 20, 2027.",
     buttonLabel: "Submit via CMT Portal"
 };
 

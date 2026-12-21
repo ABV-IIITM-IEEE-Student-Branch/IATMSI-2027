@@ -10,7 +10,7 @@ export const paperSubmissionData = {
     cfpPdfUrl: "https://drive.google.com/uc?export=download&id=1OLmtqkqmlOjP97Px7jU5EDMb-Zvha2iM",
     ieeeTemplatesUrl: "https://www.ieee.org/conferences/publishing/templates.html",
     docLatexUrl: "https://app.doclatex.com/",
-    submissionDeadline: "20th December 2026",
+    submissionDeadline: "20th January 2027",
 
     formattingText: [
         "Prospective authors are encouraged to submit full papers in PDF format not exceeding 6 pages in double-column includes all figures, tables, and references. The paper must follow the standard IEEE template (https://www.ieee.org/conferences/publishing/templates.html). Papers not compliant with the IEEE template including appropriate referencing or exceeding the page limit will be returned without review. To convert the paper in IEEE conference latex template with pdf to submit, the automated services of app.doclatex.com (https://app.doclatex.com/) can also be availed. This is also suitable for non latex users too.",
