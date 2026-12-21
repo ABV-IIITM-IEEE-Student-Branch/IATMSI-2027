@@ -7,7 +7,7 @@ export const paperSubmissionData = {
     cmtUrl: "https://cmt3.research.microsoft.com/IATMSI2027",
     // Same file as the Call for Papers page links to. See tracksData.js for why
     // it is on Drive rather than /wp-content.
-    cfpPdfUrl: "https://drive.google.com/uc?export=download&id=1OLmtqkqmlOjP97Px7jU5EDMb-Zvha2iM",
+    cfpPdfUrl: "https://drive.google.com/uc?export=download&id=1d7Fn0HKqZQSBCK5LxQ4-3ADrBcDK4p1x",
     ieeeTemplatesUrl: "https://www.ieee.org/conferences/publishing/templates.html",
     docLatexUrl: "https://app.doclatex.com/",
     submissionDeadline: "20th January 2027",
