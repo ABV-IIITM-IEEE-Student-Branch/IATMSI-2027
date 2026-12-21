@@ -197,7 +197,7 @@ export const importantDatesHeader = {
 
 export const importantDates = [
     { activity: 'Call for Papers', date: '20th June 2026' },
-    { activity: 'Full Paper Submission Due Date', oldDate: '20th December 2026', date: '20th January 2027' },
+    { activity: 'Full Paper Submission Due Date', oldDate: '20th December 2026', date: '20th January 2029' },
     { activity: 'Review Notification Deadline (Accept or Reject)', date: '30th Jan. 2027' },
     { activity: 'Camera-ready Paper Due', date: '20th March 2027' },
     { activity: 'Registration Open', date: '15th Oct. 2026' },
