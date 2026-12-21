@@ -24,43 +24,37 @@ export default function ImportantDatesSection() {
                                 </th>
                             </tr>
                         </thead>
-                        <tbody className="divide-y divide-[#C59B27]/20 text-xs md:text-sm text-neutral-800 font-medium">
-                            {importantDates.map((item, idx) => (
-                                <tr
-                                    key={idx}
-                                    className={idx % 2 === 0 ? 'bg-[#FFFDF9]' : 'bg-[#FAF5EB]/60 hover:bg-[#FAF5EB]'}
-                                >
-                                    <td className="p-4 font-bold text-[#4A121A] border-r border-[#C59B27]/20">
-                                        {item.activity}
-                                        </td>
-                                   
-<td className="p-4 font-black text-[#722332]">
-    {item.oldDate && (
-        <span
-            style={{
-                textDecoration: 'line-through',
-                textDecorationColor: '#DC2626',
-                textDecorationThickness: '2px',
-                color: '#DC2626',
-                marginRight: '10px'
-            }}
+                       
+<tbody className="divide-y divide-[#C59B27]/20 text-xs md:text-sm text-neutral-800 font-medium">
+    {importantDates.map((item, idx) => (
+        <tr
+            key={idx}
+            className={idx % 2 === 0 ? 'bg-[#FFFDF9]' : 'bg-[#FAF5EB]/60 hover:bg-[#FAF5EB]'}
         >
-            {item.oldDate}
-        </span>
-    )}
+            <td className="p-4 font-bold text-[#4A121A] border-r border-[#C59B27]/20">
+                {item.activity}
+            </td>
 
-    <span>{item.date}</span>
+            <td className="p-4 font-black text-[#722332]">
+                {item.oldDate && (
+                    <span
+                        style={{
+                            textDecoration: 'line-through',
+                            textDecorationColor: '#DC2626',
+                            textDecorationThickness: '2px',
+                            color: '#DC2626',
+                            marginRight: '10px'
+                        }}
+                    >
+                        {item.oldDate}
+                    </span>
+                )}
 
-    {item.oldDate && (
-        <span className="block text-green-700 text-xs mt-1">
-            (Deadline Extended)
-        </span>
-    )}
-</td>
-                                    </td>
-                                </tr>
-                            ))}
-                        </tbody>
+                <span>{item.date}</span>
+            </td>
+        </tr>
+    ))}
+</tbody>
                     </table>
                 </div>
             </div>
