@@ -105,6 +105,7 @@ function CircleItem({ item, index, color }) {
 }
 
 function ContentCard({ item, color, align }) {
+    console.log("Important Date Data:", item);
     // Scaled down padding, fonts, and border widths
     return (
         <div className={`${color.bg} ${color.text} ${color.border} border p-0.5 rounded-lg md:rounded-xl shadow-sm w-full relative transition-all duration-300 hover:shadow-md hover:-translate-y-0.5 group/card`}>
