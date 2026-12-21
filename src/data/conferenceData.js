@@ -200,7 +200,7 @@ export const importantDates = [
    {
     activity: 'Full Paper Submission Due Date',
     oldDate: '20th December 2026',
-    date: '20th January 2027',
+    date: '20th January 2027 (extended)',
     isDeadline: true
 },
     { activity: 'Review Notification Deadline (Accept or Reject)', date: '30th Jan. 2027' },
