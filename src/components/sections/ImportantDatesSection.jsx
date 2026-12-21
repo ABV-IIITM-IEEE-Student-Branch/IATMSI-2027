@@ -32,9 +32,30 @@ export default function ImportantDatesSection() {
                                 >
                                     <td className="p-4 font-bold text-[#4A121A] border-r border-[#C59B27]/20">
                                         {item.activity}
-                                    </td>
-                                    <td className="p-4 font-black text-[#722332]">
-                                        {item.date}
+                                    
+<td className="p-4 font-black text-[#722332]">
+    {item.oldDate && (
+        <span
+            style={{
+                textDecoration: 'line-through',
+                textDecorationColor: '#DC2626',
+                textDecorationThickness: '2px',
+                color: '#DC2626',
+                marginRight: '10px'
+            }}
+        >
+            {item.oldDate}
+        </span>
+    )}
+
+    <span>{item.date}</span>
+
+    {item.oldDate && (
+        <span className="block text-green-700 text-xs mt-1">
+            (Deadline Extended)
+        </span>
+    )}
+</td>
                                     </td>
                                 </tr>
                             ))}
